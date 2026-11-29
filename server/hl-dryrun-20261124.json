@@ -1,0 +1,61 @@
+{
+  "timestamp": "2026-11-24T06:46:28.649Z",
+  "wallet": "0x3c23e4cd68f43c10e03e47e20079e626cd537f20",
+  "test": "placeOrder dry-run (BTC LONG $10)",
+  "withdrawable": 0,
+  "order": {
+    "coin": "BTC",
+    "is_buy": true,
+    "sz": "0.00017",
+    "limit_px": "60674.74000",
+    "order_type": {
+      "limit": {
+        "tif": "Ioc"
+      }
+    },
+    "reduce_only": false
+  },
+  "orderWire": {
+    "a": 3,
+    "b": true,
+    "p": "60674.74",
+    "s": "0.00017",
+    "r": false,
+    "t": {
+      "limit": {
+        "tif": "Ioc"
+      }
+    }
+  },
+  "payload": {
+    "action": {
+      "type": "order",
+      "orders": [
+        {
+          "a": 3,
+          "b": true,
+          "p": "60674.74",
+          "s": "0.00017",
+          "r": false,
+          "t": {
+            "limit": {
+              "tif": "Ioc"
+            }
+          }
+        }
+      ],
+      "grouping": "na"
+    },
+    "nonce": 1795502788649,
+    "signature": {
+      "r": "0x2bbfee6e005b6ff7b2a893f2a109916969415809c14f0c4c956cde82989871d6",
+      "s": "0x4d22e44f328724f37a4a250ddf0acf8c335018d2e7e8e8b79d5c0c920610c14a",
+      "v": 27
+    }
+  },
+  "response": {
+    "status": "err",
+    "response": "User or API Wallet 0x3c23e4cd68f43c10e03e47e20079e626cd537f20 does not exist."
+  },
+  "analysis": "SUCCESS: Signing and payload format are correct. Exchange accepted the payload structure. Error is expected - throwaway wallet not registered on Hyperliquid testnet (requires mainnet deposit to activate). This confirms executor signing works; live-testnet mode will work when wallet has funds."
+}

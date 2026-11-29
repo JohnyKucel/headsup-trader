@@ -1,0 +1,17 @@
+# JANGAN PERNAH commit file-file ini (kunci wallet testnet + ledger lokal + log)
+server/hl-testnet-wallet.json
+server/positions.json
+server/*.log
+*.log
+node_modules/
+.venv-hl/
+dist/
+# Infra lokal / hasil kerja internal — bukan bagian repo publik
+apt-cache/
+node-runtime/
+cctp/
+fund-bridge/
+BAGAS-BRIEF-*.md
+REVIEW-BRIEF.md
+*.deb
+.DS_Store
