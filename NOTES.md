@@ -1738,3 +1738,26 @@ jadi tidak ada alamat siap pakai. **TIDAK ADA trade live** (volume Grey
   saya tidak menjalankan apa pun soal funding. Repo publik +
   submit DoraHacks tetap DITAHAN sampai parent putuskan (rencana
   29 Nov). Deadline sprint 30 Nov 02:59 WIB.
+
+## 16. Repo publik + payload submit DoraHacks — SIAP (29 Nov 2026 ~09:3x WIB, koordinator submit)
+
+- Parent putuskan (via proactivity): kerjakan repo + submit diam-diam mode paper,
+  laporkan hanya kalau sudah tersubmit. Koordinator ini hanya prep repo + payload;
+  form DoraHacks dieksekusi parent di browser.
+- Verifikasi stack sebelum kerja: backend :3101 `/health` ok paper-testnet
+  executor paper withdrawable 0; Vite :5173 200; simulator :18765 200.
+  Video `video/out/headsup-trader-demo.mp4` 90,0 dtk, 1.519.913 byte.
+- `.gitignore` diperkuat: apt-cache/, node-runtime/, cctp/, fund-bridge/,
+  BAGAS-BRIEF-*.md, REVIEW-BRIEF.md, *.deb. `video/.git` sisa scaffold
+  create-video DIHAPUS (nested repo). `video/out/` (di-ignore scaffold)
+  di-force-add supaya MP4 + frames ikut repo.
+- Secret sweep staged tree: 0 temuan (pola token/key + 64-hex).
+- Git init + commit `4066ccbe0831a8101cf324bb26bc5e7c33e5c9bc` (62 file, 3,1 MB).
+- Repo PUBLIK dibuat + push: https://github.com/JohnyKucel/headsup-trader
+  (main, `git ls-remote` cocok dengan 4066ccb). Verifikasi remote via API:
+  `video/out/` berisi frames/ + headsup-trader-demo.mp4; file wallet
+  `server/hl-testnet-wallet.json` 404 (TIDAK ada di repo). Visibility public.
+- Payload submit: `DORAHACKS-SUBMIT.md` (judul, deskripsi, track, 5 feature
+  request, + 4 hal belum diputuskan: akun DoraHacks, alamat payout USDT
+  butuh konfirmasi Grey, lisensi ToS L4, URL video di form).
+- Mode tetap PAPER, tanpa dana nyata. Deadline 30 Nov 02:59 WIB.
